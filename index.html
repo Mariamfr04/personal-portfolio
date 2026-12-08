@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <a href="#top" class="logo">Mariam Frehat</a>
+        <nav>
+            <ul class="ulNav">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="assets/Mariam_Frehat_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn">Resume / CV</a>
+    </header>
+    <main>
+        <section id="top" class="heroSection">
+            <p class="p1-Hero-Section">Hi, my name is</p>
+            <h1 class="h1-Hero-Section">Mariam Frehat</h1>
+            <h2 class="h2-Hero-Section">Full-Stack Web Developer | Focusing on .NET Back-End</h2>
+            <p class="p2-Hero-Section">I’m a Computer Science graduate from Yarmouk University and a Full-Stack Web
+                Developer focusing on .NET back-end development. I enjoy building reliable server-side architectures and
+                designing clean, responsive web interfaces.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btnHero">View My Projects</a>
+                <a href="#contact" class="btn">Get In Touch</a>
+            </div>
+
+        </section>
+
+        <section id="about" class="AboutSection">
+            <h2 class="section-title"><span>01.</span> About Me</h2>
+            <p class="P-About">I am a Computer Science graduate from <span>Yarmouk University</span> with a strong focus
+                on Full-Stack Web Development and back-end engineering. Through hands-on experience in <span>ASP.NET
+                    MVC</span> and the <span>.NET ecosystem</span>, I enjoy architecting clean server-side systems and
+                building responsive, user-focused web interfaces from the ground up.</p>
+            <div class="about-cards">
+                <div class="card">
+                    <span class="card-badge">Education</span>
+                    <h3 class="H">B.Sc. in Computer Science</h3>
+                    <p class="P-about">Yarmouk University</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-badge">Training</span>
+                    <h3 class="H">ASP.NET MVC Trainee</h3>
+                    <p class="P-about">The Hope International</p>
+                </div>
+
+                <div class="card">
+                    <span class="card-badge">Focus</span>
+                    <h3 class="H">Full-Stack & .NET</h3>
+                    <p class="P-about">Back-End & Web Interfaces</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="ProjectsSection">
+            <h2 class="section-title"><span>02.</span> Projects</h2>
+            <div class="malaeb-card">
+                <div class="malaeb-badge">
+                    <span class="card-badge">Graduation Project • TechForward Initiative (Intaj) & GSC</span>
+                    <span class="card-badge">Feb 2026 – Jun 2026</span>
+                </div>
+                <h3 class="H">MALAEB – Football Match Management Platform</h3>
+                <p class="P-Projects">Developed in collaboration with Global Sports Community (GSC), architecting a
+                    smart waiting list system with queue-based promotion, eligibility validation, and scheduling
+                    conflict detection, alongside dynamic position-based booking and real-time match notifications.</p>
+                <button type="button" class="details-toggle-btn" id="malaeb-toggle-btn">
+                    View System Architecture & Details ▾
+                </button>
+                <div class="project-details-box" id="malaeb-details" hidden>
+                    <h4 class="details-subtitle">Smart Waiting List System (Core Focus):</h4>
+                    <ul class="details-list">
+                        <li><strong>Join Eligibility by Match Type:</strong> Validated player access before joining the
+                            queue—allowing open entry for Public matches, requiring approved community membership for
+                            Community matches, and routing players exclusively to their respective team queue in
+                            Community-vs-Community (CvC) fixtures.</li>
+                        <li><strong>Priority Queue & Position Matching:</strong> Built a First-In, First-Out (FIFO)
+                            promotion engine that automatically fills vacated spots based on join order—matching the
+                            exact vacated role (or general slot) in position-based matches, or promoting strictly by
+                            queue priority in general matches.</li>
+                        <li><strong>Conflict Detection & Smart Notifications:</strong> Automatically skipped players who
+                            already had a confirmed match on the same date, confirmed the booking and sent a direct
+                            promotion alert to the eligible player, or broadcasted an open-spot notification exclusively
+                            to conflict-free waiting list members when no auto-match occurred.</li>
+                    </ul>
+
+                    <h4 class="details-subtitle">Additional Platform Contributions:</h4>
+                    <ul class="details-list">
+                        <li><strong>Position-Based Booking & Match Setup:</strong> Built an interactive formation-based
+                            booking UI with real-time slot updates, alongside the organizer’s Create Match flow (venues,
+                            pricing, formations, and stadium uploads).</li>
+                        <li><strong>End-to-End Testing:</strong> Tested multi-user waiting list scenarios, edge cases,
+                            and notification flows to ensure reliable system behavior.</li>
+                    </ul>
+                </div>
+                <div class="tech-tags">
+                    <span class="card-badge">React Native</span>
+                    <span class="card-badge">Expo Router</span>
+                    <span class="card-badge">Next.js</span>
+                    <span class="card-badge">TypeScript</span>
+                    <span class="card-badge">Supabase</span>
+                    <span class="card-badge">PostgreSQL</span>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="card">
+                    <span class="card-badge">Desktop Application • Java</span>
+                    <h3 class="H">Employee & Salary Management System</h3>
+                    <p class="P-Projects">A Java Swing desktop application built with layered OOP architecture
+                        (inheritance
+                        and polymorphism) to manage employee CRUD operations, department-based filtering via HashMaps,
+                        and
+                        automated payroll reports.</p>
+                    <div class="tech-tags">
+                        <span class="card-badge">Java</span>
+                        <span class="card-badge">Java Swing</span>
+                        <span class="card-badge">OOP</span>
+                        <span class="card-badge">Data Structures</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="card-badge">Console Application • C++</span>
+                    <h3 class="H">Smart Bill Calculator</h3>
+                    <p class="P-Projects">A C++ console application applying Object-Oriented Programming and
+                        encapsulation
+                        to generate itemized product bills, featuring input validation, automated bulk-discount rules,
+                        and
+                        tax calculations.</p>
+                    <div class="tech-tags">
+                        <span class="card-badge">C++</span>
+                        <span class="card-badge">OOP</span>
+                        <span class="card-badge">Encapsulation</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="skills" class="SkillsSection">
+            <h2 class="section-title"><span>03.</span>Skills</h2>
+            <div class="skills-grids">
+                <div class="card">
+                    <span class="card-title">Programming Languages & Web</span>
+                    <div class="tech-tags">
+                        <span class="card-discription">C# (Fundamentals)</span>
+                        <span class="card-discription">Java</span>
+                        <span class="card-discription">C++</span>
+                        <span class="card-discription">HTML</span>
+                        <span class="card-discription">CSS</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="card-title">Back-End Technologies</span>
+                    <div class="tech-tags">
+                        <span class="card-discription">ASP.NET MVC</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="card-title">Database</span>
+                    <div class="tech-tags">
+                        <span class="card-discription">Supabase</span>
+                        <span class="card-discription">PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="card-title">Development Tools</span>
+                    <div class="tech-tags">
+                        <span class="card-discription">Git(Fundamentals)</span>
+                        <span class="card-discription">GitHub</span>
+                        <span class="card-discription">VS Code</span>
+                        <span class="card-discription">Visual Studio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="certifications" class="CertificationsSection">
+            <h2 class="section-title"><span>04.</span>Certifications</h2>
+            <div class="skills-grids">
+                <div class="card">
+                    <span class="card-title">The Hope International Company</span>
+                    <h3 class="H">ASP.NET MVC Training</h3>
+                    <p class="P-certificatios">Completed: Apr 2026</p>
+                    <a href="assets/Hope company.pdf" target="_blank" rel="noopener noreferrer" class="btnHero">View
+                        Certificate</a>
+                </div>
+                <div class="card">
+                    <span class="card-title">Al Hussein Technical University</span>
+                    <h3 class="H"> Full Stack Web Development Certification</h3>
+                    <p class="P-certificatios">Completed: Mar 2025</p>
+                    <a href="assets/full stack.pdf" target="_blank" rel="noopener noreferrer" class="btnHero">View
+                        Certificate</a>
+                </div>
+                <div class="card">
+                    <span class="card-title">Al-Azimah Academy for Consulting and Training</span>
+                    <h3 class="H"> C++ Programming Certification</h3>
+                    <p class="P-certificatios">Completed: Jul 2025</p>
+                    <a href="assets/C++.pdf" target="_blank" rel="noopener noreferrer" class="btnHero">View
+                        Certificate</a>
+                </div>
+                <div class="card">
+                    <span class="card-title">Al-Azimah Academy for Consulting and Training</span>
+                    <h3 class="H"> Java Programming Certification</h3>
+                    <p class="P-certificatios">Completed: Sep 2026</p>
+                    <a href="assets/Java.pdf" target="_blank" rel="noopener noreferrer" class="btnHero">View
+                        Certificate</a>
+                </div>
+            </div>
+            <div class="malaeb-card">
+                <div class="course-intro">
+                    <h3 class="H">Microsoft Back-End Developer Professional Certificate (Coursera)</h3>
+                    <span class="card-discription">In progress</span>
+                </div>
+                <p class="P-certificatios">A structured program covering C# OOP, ASP.NET back-end solutions, relational
+                    databases, security, and CI/CD deployment.</p>
+                <p class="P-certificatios">
+                    <i class="fa-regular fa-circle-check"></i> Foundations of Coding Back-End
+                    <a href="https://www.coursera.org/account/accomplishments/verify/YKBZNBMW5W8K" target="_blank"
+                        rel="noopener noreferrer" class="cert-inline-link">Verify↗</a>
+                </p>
+                <p class="P-certificatios">
+                    <i class="fa-regular fa-circle-check"></i> Introduction to Programming With C#
+                    <a href="https://www.coursera.org/account/accomplishments/verify/6Q7NX4B2VEGT" target="_blank"
+                        rel="noopener noreferrer" class="cert-inline-link">Verify↗</a>
+                </p>
+                <p class="P-certificatios">
+                    <i class="fa-solid fa-hourglass-half"></i> Back-End Development with .NET (In Progress)
+                </p>
+
+            </div>
+            <div class="malaeb-card">
+                <div class="course-intro">
+                    <h3 class="H">Meta Front-End Developer Professional Certificate (Coursera)</h3>
+                    <span class="card-discription">In progress</span>
+                </div>
+                <p class="P-certificatios">A structured program covering responsive web development with HTML, CSS, and
+                    JavaScript, React components, UI/UX design principles, and version control.</p>
+                <p class="P-certificatios">
+                    <i class="fa-regular fa-circle-check"></i> Introduction to Front-End Development
+                    <a href="https://www.coursera.org/account/accomplishments/verify/F35B9VQFHHS9" target="_blank"
+                        rel="noopener noreferrer" class="cert-inline-link">Verify↗</a>
+                </p>
+                <p class="P-certificatios">
+                    <i class="fa-regular fa-circle-check"></i> HTML and CSS in depth
+                    <a href="https://www.coursera.org/account/accomplishments/verify/KJ15BWID4AHT" target="_blank"
+                        rel="noopener noreferrer" class="cert-inline-link">Verify↗</a>
+                </p>
+                <p class="P-certificatios">
+                    <i class="fa-solid fa-hourglass-half"></i> Programming with JavaScript (In Progress)
+                </p>
+
+            </div>
+        </section>
+
+        <section id="contact" class="ContactSection">
+            <h2 class="section-title"><span>05.</span>Contact</h2>
+            <div class="malaeb-card contact-card">
+                <h3 class="H">Get In Touch</h3>
+                <p class="P-About">I’m currently open to Full-Stack and .NET Back-End Developer opportunities. Whether
+                    you have a question, a project idea, or a role in mind, feel free to reach out.</p>
+                <div class="hero-btns">
+                    <a href="https://mail.google.com/mail/?view=cm&to=mariamfrehat967@gmail.com" target="_blank" rel="noopener noreferrer"
+                        class="btnHero">
+                        <i class="fa-regular fa-envelope"></i> Email Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/mariam-frehat" target="_blank" rel="noopener noreferrer"
+                        class="btn">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/Mariamfr04" target="_blank" rel="noopener noreferrer" class="btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Designed & Built by Mariam Frehat &copy; 2026</p>
+    </footer>
+    <script>
+        const toggleBtn = document.getElementById("malaeb-toggle-btn");
+        const detailsBox = document.getElementById("malaeb-details");
+
+        toggleBtn.addEventListener("click", () => {
+            const isHidden = detailsBox.hidden;
+            detailsBox.hidden = !isHidden;
+            toggleBtn.textContent = isHidden
+                ? "Hide System Architecture ▴"
+                : "View System Architecture & Details ▾";
+        });
+    </script>
+</body>
+
+</html>
